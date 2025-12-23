@@ -1,0 +1,577 @@
+<! DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title> Regalito ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- FONDO CON NIEVE ❄️ -->
+    <div class="snow-background">
+        <div class="snowflake">❄️</div>
+        <div class="snowflake">❄️</div>
+        <div class="snowflake">❄️</div>
+        <div class="snowflake">❄️</div>
+        <div class="snowflake">❄️</div>
+        <div class="snowflake">❄️</div>
+        <div class="snowflake">❄️</div>
+        <div class="snowflake">❄️</div>
+        <div class="snowflake">❄️</div>
+        <div class="snowflake">❄️</div>
+    </div>
+
+    <!-- PANTALLA DE DESEMPACAR REGALO 🎁 -->
+    <div id="pantalla-regalo" class="pantalla-regalo">
+        <div class="fondo-regalo">
+            <div class="caja-regalo">
+                <div class="lado-caja lado-frontal"></div>
+                <div class="lado-caja lado-izquierdo"></div>
+                <div class="lado-caja lado-derecho"></div>
+                <div class="tapa-caja">
+                    <div class="cinta-dorada cinta-horizontal"></div>
+                    <div class="cinta-dorada cinta-vertical"></div>
+                    <div class="moño">🎀</div>
+                </div>
+            </div>
+
+            <div class="contenido-regalo">
+                <h1 class="titulo-regalo">Tu Regalo de Navidad</h1>
+                <p class="subtitulo-regalo">Un viaje por nuestro amor</p>
+                
+                <button id="boton-abrir" class="boton-abrir">
+                    <span class="boton-emoji">🎁</span>
+                    <span class="boton-texto">Abre tu regalo</span>
+                </button>
+
+                <p class="instruccion-regalo">Haz clic en la caja para abrir</p>
+            </div>
+
+            <!-- CAMPANAS NAVIDEÑAS -->
+            <div class="campanas-container">
+                <div class="campana">🔔</div>
+                <div class="campana">🔔</div>
+                <div class="campana">🔔</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AUDIO DE CAMPANAS -->
+    <audio id="audio-campanas" preload="auto">
+        <source src="campanas.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- RESTO DE LA PÁGINA (todo lo anterior) -->
+    <section id="hero" class="hero">
+        ... 
+    </section>
+
+    <!-- SECCIÓN ÁRBOL DE RECUERDOS (NUEVO) -->
+    <section id="arbol-recuerdos" class="arbol-section">
+        <div class="container">
+            <h2 class="section-title">🎄 Árbol de Nuestros Recuerdos 🎄</h2>
+            <p class="section-subtitle">Cada momento es un adorno en mi corazón</p>
+
+            <div class="arbol-container">
+                <div class="arbol-visual">
+                    <!-- Parte superior del árbol -->
+                    <div class="arbol-cuerpo arbol-parte-1"></div>
+                    <div class="arbol-cuerpo arbol-parte-2"></div>
+                    <div class="arbol-cuerpo arbol-parte-3"></div>
+                    <div class="estrella-arbol">⭐</div>
+                    
+                    <!-- Tronco -->
+                    <div class="tronco-arbol"></div>
+                </div>
+
+                <!-- Adornos con momentos especiales -->
+                <div class="adornos-grid">
+                    <div class="adorno adorno-1">
+                        <span class="adorno-emoji">💕</span>
+                        <p class="adorno-texto">El día que nos conocimos</p>
+                    </div>
+                    <div class="adorno adorno-2">
+                        <span class="adorno-emoji">❤️</span>
+                        <p class="adorno-texto">Tu primera sonrisa</p>
+                    </div>
+                    <div class="adorno adorno-3">
+                        <span class="adorno-emoji">💖</span>
+                        <p class="adorno-texto">Nuestro primer beso</p>
+                    </div>
+                    <div class="adorno adorno-4">
+                        <span class="adorno-emoji">💗</span>
+                        <p class="adorno-texto">Viajes juntos</p>
+                    </div>
+                    <div class="adorno adorno-5">
+                        <span class="adorno-emoji">💝</span>
+                        <p class="adorno-texto">Noches especiales</p>
+                    </div>
+                    <div class="adorno adorno-6">
+                        <span class="adorno-emoji">✨</span>
+                        <p class="adorno-texto">Cada día contigo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN LISTA DE RAZONES (CALENDARIO ADVIENTO) -->
+    <section id="lista-razones" class="lista-razones-section">
+        <div class="container">
+            <h2 class="section-title">🎄 25 Razones Por Las Que Te Amo 🎄</h2>
+            <p class="section-subtitle">Una para cada día de Navidad y más allá</p>
+
+            <div class="razones-grid">
+                <div class="razon-item">
+                    <div class="razon-numero">1</div>
+                    <p class="razon-texto">Tu sonrisa ilumina mis días</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">2</div>
+                    <p class="razon-texto">Tu forma de reír es contagiosa</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">3</div>
+                    <p class="razon-texto">Como dices mi nombre</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">4</div>
+                    <p class="razon-texto">Tu corazón puro y bondadoso</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">5</div>
+                    <p class="razon-texto">Tus ojos dicen todo sin hablar</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">6</div>
+                    <p class="razon-texto">Tu inteligencia me fascina</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">7</div>
+                    <p class="razon-texto">La forma en que me miras</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">8</div>
+                    <p class="razon-texto">Tu lealtad sin condiciones</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">9</div>
+                    <p class="razon-texto">Cómo me haces sentir especial</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">10</div>
+                    <p class="razon-texto">Tu paciencia conmigo</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">11</div>
+                    <p class="razon-texto">Tus abrazos calientan mi alma</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">12</div>
+                    <p class="razon-texto">Como apoyas mis sueños</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">13</div>
+                    <p class="razon-texto">Tu sentido del humor</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">14</div>
+                    <p class="razon-texto">Los momentos silenciosos contigo</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">15</div>
+                    <p class="razon-texto">Tu fuerza en momentos difíciles</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">16</div>
+                    <p class="razon-texto">Cómo me entiende sin palabras</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">17</div>
+                    <p class="razon-texto">Tu generosidad sin límites</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">18</div>
+                    <p class="razon-texto">Los planes futuros juntos</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">19</div>
+                    <p class="razon-texto">Tu forma de amar es auténtica</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">20</div>
+                    <p class="razon-texto">Como me calmas cuando estoy ansioso</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">21</div>
+                    <p class="razon-texto">Tu independencia me inspira</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">22</div>
+                    <p class="razon-texto">Cada detalle que tienes para mí</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">23</div>
+                    <p class="razon-texto">Tu pasión por la vida</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">24</div>
+                    <p class="razon-texto">Cómo creces cada día</p>
+                </div>
+                <div class="razon-item">
+                    <div class="razon-numero">25</div>
+                    <p class="razon-texto">Eres mi mejor regalo de Navidad</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FONDO ANIMADO SUTIL -->
+    <div class="animated-background">
+        <div class="floating-heart">❤️</div>
+        <div class="floating-heart">💕</div>
+        <div class="floating-heart">💖</div>
+        <div class="floating-heart">💗</div>
+        <div class="floating-heart">💝</div>
+        <div class="floating-heart">❤️</div>
+        <div class="floating-heart">💕</div>
+        <div class="floating-heart">💖</div>
+    </div>
+
+    <!-- SECCIÓN 1: PORTADA / BIENVENIDA -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Para Mi Negrita</h1>
+            <p class="hero-subtitle">Un pequeño regalo de mi corazón</p>
+            <div class="hero-image-container">
+                <img src="images/main.jpg" alt="Nuestra foto principal" class="hero-image">
+            </div>
+            <p class="hero-quote">"En cada momento contigo, encuentro la magia de amar a alguien tan especial como tú"</p>
+            <p class="hero-name">Annie Denisse</p>
+            <a href="#historia" class="scroll-btn">Descubre mi mensaje ↓</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CONTADOR DE DÍAS -->
+<section id="contador" class="contador">
+    <div class="container">
+        <h2 class="section-title">Nuestro Viaje Juntos</h2>
+        <p class="section-subtitle">Contando cada momento especial</p>
+        
+        <div class="contador-content">
+            <div class="contador-box">
+                <div class="contador-numero" id="dias">0</div>
+                <div class="contador-label">Días</div>
+            </div>
+            <div class="contador-box">
+                <div class="contador-numero" id="meses">0</div>
+                <div class="contador-label">Meses</div>
+            </div>
+            <div class="contador-box">
+                <div class="contador-numero" id="anos">0</div>
+                <div class="contador-label">Años</div>
+            </div>
+        </div>
+        
+        <p class="contador-frase">Desde el día que nuestras vidas cambiaron para siempre</p>
+        <p class="contador-fecha" id="fechaInicio">Comenzamos:  --/--/----</p>
+    </div>
+</section>
+
+<!-- SECCIÓN MAPA SIMBÓLICO -->
+<section id="mapa" class="mapa-section">
+    <div class="container">
+        <h2 class="section-title">La Distancia No Nos Separa</h2>
+        <p class="section-subtitle">Un corazón, dos ciudades, una historia</p>
+        
+        <div class="mapa-container">
+            <!-- Ciudad 1 -->
+            <div class="ciudad ciudad-1">
+                <div class="ciudad-emoji">❤️</div>
+                <div class="ciudad-nombre">Tu Ciudad</div>
+                <div class="ciudad-label">[Tu ciudad aquí]</div>
+            </div>
+            
+            <!-- LÍNEA CONECTORA SIMPLE Y FUNCIONAL -->
+<div class="linea-conectora">
+    <div class="linea-visual"></div>
+    <div class="corazon-viajero">💕</div>
+</div>
+            
+            <!-- Ciudad 2 -->
+            <div class="ciudad ciudad-2">
+                <div class="ciudad-emoji">💕</div>
+                <div class="ciudad-nombre">Mi Ciudad</div>
+                <div class="ciudad-label">[Mi ciudad aquí]</div>
+            </div>
+        </div>
+        
+        <!-- Distancia -->
+        <div class="distancia-info">
+            <p class="distancia-texto">Aunque nos separen <span class="distancia-numero" id="distanciaKm">XXX</span> km,</p>
+            <p class="distancia-frase">nuestros corazones están siempre unidos</p>
+        </div>
+        
+        <!-- Hechos especiales -->
+            <div class="hecho-item">
+                <span class="hecho-emoji">📞</span>
+                <p class="hecho-texto">Videollamadas<br>sin fin</p>
+            </div>
+            <div class="hecho-item">
+                <span class="hecho-emoji">💌</span>
+                <p class="hecho-texto">Mensajes<br>de amor infinitos</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- SECCIÓN 2: NUESTRA HISTORIA -->
+    <section id="historia" class="historia">
+        <div class="container">
+            <h2 class="section-title">Nuestra Historia</h2>
+            <p class="section-subtitle">Los momentos que hacen especial nuestro amor</p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-image">
+                        <img src="images/momento1.jpg" alt="El Comienzo">
+                    </div>
+                    <div class="timeline-date">Día que nos conocimos</div>
+                    <div class="timeline-content">
+                        <h3>El Comienzo</h3>
+                        <p>El día que nuestras vidas cambiaron para siempre.   Ese momento mágico donde sentí que encontraba algo especial.  </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-image">
+                        <img src="images/momento2.jpg" alt="El Instante Perfecto">
+                    </div>
+                    <div class="timeline-date">Nuestro primer beso</div>
+                    <div class="timeline-content">
+                        <h3>El Instante Perfecto</h3>
+                        <p>Un momento que sellaría por siempre el comienzo de la historia más hermosa de mi vida. </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-image">
+                        <img src="images/momento3.jpg" alt="Cada Día Contigo">
+                    </div>
+                    <div class="timeline-date">Hoy</div>
+                    <div class="timeline-content">
+                        <h3>Cada Día Contigo</h3>
+                        <p>Y seguiremos escribiendo nuestra historia juntos, creando recuerdos hermosos cada día.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: RAZONES POR LAS QUE TE AMO -->
+    <section id="razones" class="razones">
+        <div class="container">
+            <h2 class="section-title">Razones por las que te amo</h2>
+            <p class="section-subtitle">Porque hay infinitas razones</p>
+            
+            <div class="razones-grid">
+                <div class="razon-card">
+                    <div class="razon-emoji">😊</div>
+                    <h3>Tu sonrisa</h3>
+                    <p>Esa sonrisa que ilumina mis días más oscuros</p>
+                </div>
+                <div class="razon-card">
+                    <div class="razon-emoji">❤️</div>
+                    <h3>Tu corazón</h3>
+                    <p>La generosidad y bondad que llevas dentro</p>
+                </div>
+                <div class="razon-card">
+                    <div class="razon-emoji">✨</div>
+                    <h3>Tu magia</h3>
+                    <p>La forma especial en que haces única cada momento</p>
+                </div>
+                <div class="razon-card">
+                    <div class="razon-emoji">💪</div>
+                    <h3>Tu fuerza</h3>
+                    <p>Tu valentía y determinación me inspiran</p>
+                </div>
+                <div class="razon-card">
+                    <div class="razon-emoji">🌟</div>
+                    <h3>Tu luz</h3>
+                    <p>Brillas de una manera que nadie más puede</p>
+                </div>
+                <div class="razon-card">
+                    <div class="razon-emoji">🎁</div>
+                    <h3>Tu presencia</h3>
+                    <p>El mejor regalo es tenerte en mi vida</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4: CARTA ESPECIAL -->
+    <section id="carta" class="carta">
+        <div class="container">
+            <h2 class="section-title">Una Carta Para Ti</h2>
+            
+            <div class="letter-content">
+                <p class="letter-greeting">Mi amor,</p>
+                
+                <p>Quería tomarme este momento especial para decirte algo que siento cada día:   eres la mejor decisión que mi corazón ha tomado. </p>
+                
+                <p>Desde el día que nos conocimos, mi vida cambió de una manera que jamás imaginé.  Cada sonrisa tuya me recuerda por qué creo en la magia.   Cada momento contigo se siente especial, ya sea en los grandes detalles o en las pequeñas cosas cotidianas que hacen mi vida más luminosa.</p>
+                
+                <p>Me encanta cómo eres:   tu risa, tu ternura, tu fuerza, la forma en que ves el mundo con tanta belleza. Admiro tu corazón, tu generosidad y esa capacidad única que tienes de hacer que todo a tu alrededor brille. </p>
+                
+                <p>Quiero que sepas que cada día elijo estar contigo. No es una obligación, es una elección del corazón, porque contigo encuentro mi paz, mi alegría, mi hogar.  </p>
+                
+                <p>Gracias por creer en nosotros, por apoyarme en los momentos difíciles, por celebrar conmigo mis alegrías.   Gracias por ser exactamente quien eres.</p>
+                
+                <p>Te prometo seguir amándote cada día más, ser tu compañero incondicional y continuar escribiendo esta hermosa historia juntos.  Contigo quiero envejecer, reír, soñar y crear los momentos más bonitos de la vida. </p>
+                
+                <p>Eres mi amor, mi inspiración, mi mayor bendición.</p>
+                
+                <p class="letter-closing">Con todo mi corazón,<br>❤️</p>
+                <p class="letter-signature">[TU NOMBRE]</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 5: MÚSICA -->
+<section id="musica" class="musica">
+    <div class="container">
+        <h2 class="section-title">Canción que te quiero dedicar</h2>
+        <p class="section-subtitle">Una canción especial para ti</p>
+        
+        <div class="music-container">
+            <a href="https://open.spotify.com/intl-es/track/2H2cizjbV5P9ZJZqSDQAmE?si=9c85b64bffb24010" target="_blank" class="spotify-btn">
+                <span class="spotify-icon">🎵</span>
+                <span class="spotify-text">Escuchar en Spotify</span>
+            </a>
+            <p class="music-info">Haz clic para abrir la canción en Spotify</p>
+        </div>
+    </div>
+</section>
+
+<!-- SECCIÓN AUDIO CON MI VOZ -->
+<section id="audio" class="audio-section">
+    <div class="container">
+        <h2 class="section-title">Escúchame</h2>
+        <p class="section-subtitle">Un mensaje de mi corazón para ti</p>
+        
+        <div class="audio-container">
+            <button id="audioBtn" class="audio-btn">
+                <span class="audio-icon">🎤</span>
+                <span class="audio-text">Reproducir Mi Voz</span>
+            </button>
+            
+            <div class="audio-visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            
+            <audio id="audioPlayer2" class="audio-file">
+                <!-- REEMPLAZA ESTO CON TU AUDIO -->
+                <source src="miaudio.mp3" type="audio/mpeg">
+                Tu navegador no soporta audio. 
+            </audio>
+            
+            <div class="audio-info">
+                <p class="audio-duracion">Duración: <span id="duracion">0:00</span></p>
+                <p class="audio-frase">"Solo quería decirte que…"</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECCIÓN FINAL ÉPICA -->
+<section id="final" class="final-section">
+    <div class="container">
+        <!-- PARTE 1: PROMESA ESCRITA -->
+        <div class="promesa-container">
+            <div class="promesa-card">
+                <h2 class="promesa-titulo">Una Promesa</h2>
+                
+                <div class="promesa-contenido">
+                    <p class="promesa-linea">Te prometo amarte cada día más,</p>
+                    <p class="promesa-linea">estar contigo en las buenas y malas,</p>
+                    <p class="promesa-linea">y hacerte la persona más feliz del mundo.</p>
+                    
+                    <div class="firma-animada">
+                        <p class="firma">[Tu nombre aquí]</p>
+                        <div class="firma-linea"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PARTE 2: DECLARACIÓN CON CONFETI -->
+        <div class="declaracion-container">
+            <div class="declaracion-box">
+                <h2 class="declaracion-titulo">Una Última Cosa...</h2>
+                
+                <p class="declaracion-texto">Hoy, mañana y siempre,</p>
+                <p class="declaracion-texto">seguiré amándote.</p>
+                
+                <p class="declaracion-subtexto">No porque sea perfecto,</p>
+                <p class="declaracion-subtexto">sino porque eres tú.</p>
+                
+                <div class="corazon-grande">❤️</div>
+                
+                <p class="declaracion-final">T E   A M O</p>
+            </div>
+        </div>
+
+        <!-- PARTE 3: PROMESA EN LUCIÉRNAGA -->
+        <div class="luciernaga-container">
+            <div class="luciernaga-text">
+                <p class="luciernaga-linea">✨</p>
+                <p class="luciernaga-titulo">T E   A M O</p>
+                <p class="luciernaga-linea">✨</p>
+                
+                <p class="luciernaga-subtitulo">Y eso es lo único cierto en mi vida</p>
+            </div>
+        </div>
+
+        <!-- BOTÓN FINAL -->
+        <div class="boton-final-container">
+            <button id="volverAlInicio" class="boton-volver">
+                <span class="boton-emoji">💕</span>
+                <span class="boton-texto">Vuelve al inicio y léelo todo de nuevo</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- CONFETI (Se activa automáticamente) -->
+    <canvas id="confetti"></canvas>
+</section>
+
+
+    <!-- SECCIÓN 6: CIERRE -->
+    <section id="cierre" class="cierre">
+        <div class="container">
+            <div class="cierre-content">
+                <h2>Te amo</h2>
+                <p>Hoy, mañana y siempre</p>
+                <div class="hearts">
+                    <span class="heart">❤️</span>
+                    <span class="heart">💕</span>
+                    <span class="heart">💖</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Hecho con 💕 para ti</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
